@@ -1,0 +1,11 @@
+{
+  "version": "0.9.1",
+  "file": "Energy Systems Design Assistant_0.9.1_x64-setup.exe",
+  "url": "https://raw.githubusercontent.com/engsaifhayder-oss/energy-design-assistant-updates/main/Energy%20Systems%20Design%20Assistant_0.9.1_x64-setup.exe",
+  "sha256": "cef2ab37c21f8af2b2b2d37907ceee0d36b49feb5f937d01d29b148da43a4d76",
+  "size": 19441698,
+  "commit": "98db900ca18a6c135b530a98b6e36d6665b7ff1f",
+  "published": "2026-12-03T06:51:36Z",
+  "notes_ar": "• التحديثات تُنزَّل من مستودع عام مخصص للتحديثات فقط.\n• رسالة أوضح عند تعذر الوصول إلى خادم التحديثات.",
+  "notes_en": "• Updates are downloaded from a public repository that holds update files only.\n• Clearer message when the update server cannot be reached."
+}
