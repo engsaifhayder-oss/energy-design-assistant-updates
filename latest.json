@@ -1,0 +1,11 @@
+{
+  "version": "0.12.0",
+  "file": "Energy Systems Design Assistant_0.12.0_x64-setup.exe",
+  "url": "https://raw.githubusercontent.com/engsaifhayder-oss/energy-design-assistant-updates/main/Energy%20Systems%20Design%20Assistant_0.12.0_x64-setup.exe",
+  "sha256": "aac3e9323199cee956c515220dcb76ce479b50280901b839737590e44cb81912",
+  "size": 32681889,
+  "commit": "28b41224ccf447084ed56ea010c71df2546a6136",
+  "published": "2026-12-10T12:37:46Z",
+  "notes_ar": "• مكتبة معدات مدمجة من أوراق بيانات المصنعين (موثقة، مع ملف ورقة البيانات):\n  - ألواح AIKO-G620…G650-MCH72Dw (7 طرازات).\n  - انفيرترات Deye SUN-5…25K-SG01HP3-EU-AM2 (8 طرازات).\n  - بطاريات Pylontech Fidus Battery Plus FB-L-16 / FB-L-16-Pro، وSRNE SR-EOS05B وSR-EOS10B.",
+  "notes_en": "• Built-in equipment library from manufacturer datasheets (verified, datasheet attached): AIKO-G620…G650-MCH72Dw modules, Deye SUN-5…25K-SG01HP3-EU-AM2 inverters, Pylontech Fidus Battery Plus FB-L-16/-Pro and SRNE SR-EOS05B/10B batteries."
+}
