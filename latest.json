@@ -1,0 +1,11 @@
+{
+  "version": "0.15.0",
+  "file": "Energy Systems Design Assistant_0.15.0_x64-setup.exe",
+  "url": "https://raw.githubusercontent.com/engsaifhayder-oss/energy-design-assistant-updates/main/Energy%20Systems%20Design%20Assistant_0.15.0_x64-setup.exe",
+  "sha256": "e60c55d4fbf21db19afdb9e2b925441a8bca43640c5f96c70529eb5a0d1aa620",
+  "size": 36460538,
+  "commit": "cd0d612dfbd21eeb30c424cec3b4f75f5908499e",
+  "published": "2026-12-13T12:35:26Z",
+  "notes_ar": "• مكتبة المعدات: أُضيفت بطاريات Dyness PowerRack HV2 من ورقة البيانات V1.0-20240112 (موثقة، مع ملف ورقة البيانات):\n  - وحدة HV4875 (48 V، 75 Ah، 3.6 kWh، حتى 16 على التوالي مع وحدة التحكم BDU100).\n  - PowerRack HV2-7s (336 V، 25.2 kWh) وPowerRack HV2-11s (528 V، 39.6 kWh).\n• ورقة بيانات Deye SUN-5…25K-SG01HP3-EU-AM2 (230724) مطابقة للسجلات الموجودة.\n• حقل جديد للبطاريات: أقصى عدد وحدات على التوالي حسب المصنع؛ يستخدمه الحساب البسيط عند اقتراح ترتيب البطاريات.\n• الحساب البسيط ينبه عند وجود أكثر من مجموعة بطاريات على التوازي لتأكيد ذلك مع المصنع.",
+  "notes_en": "• Equipment library: Dyness PowerRack HV2 batteries added from datasheet V1.0-20240112 (verified, datasheet attached):\n  - HV4875 module (48 V, 75 Ah, 3.6 kWh, up to 16 in series with the BDU100 control unit).\n  - PowerRack HV2-7s (336 V, 25.2 kWh) and PowerRack HV2-11s (528 V, 39.6 kWh).\n• Deye SUN-5…25K-SG01HP3-EU-AM2 datasheet (230724) matches the existing records.\n• New battery field: maximum units in series (manufacturer); used by the Simple calculation when it suggests the battery arrangement.\n• The Simple calculation flags more than one battery string in parallel, to be confirmed with the manufacturer."
+}
